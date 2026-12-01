@@ -3,12 +3,14 @@ import Footer2 from "@/components/landing/footer2";
 import { FileText } from "lucide-react";
 
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Terms of Service",
   description:
     "Read the terms and conditions for using Hindustaan Innovations Private Limited services, systems, and website.",
-};
+  canonical: "/terms",
+});
 
 const SECTIONS = [
   {

@@ -5,6 +5,7 @@ import { Navbar2 } from "@/components/landing/navbar2";
 import Footer2 from "@/components/landing/footer2";
 import careersData from "@/careers.json";
 import JobDetailsClient from "@/components/career/JobDetailsClient";
+import { buildPageMetadata } from "@/lib/seo";
 
 
 function getJobById(id: string) {
@@ -27,16 +28,11 @@ export async function generateMetadata({
   const job = getJobById(id);
   if (!job) notFound();
 
-  return {
+  return buildPageMetadata({
     title: `${job.title} - ${job.department}`,
     description: `Join our team at Hindustaan Innovations Private Limited as a ${job.title} in the ${job.department} department. Explore the role, responsibilities, and how you can contribute to our company's success.`,
-    openGraph: {
-      title: `${job.title} - ${job.department} | Hindustaan Innovations Private Limited`,
-      description: `Join our team at Hindustaan Innovations Private Limited as a ${job.title} in the ${job.department} department. Explore the role, responsibilities, and how you can contribute to our company's success.`,
-      url: `https://hindustaan.in/career/${id}`,
-      siteName: "Hindustaan Innovations Private Limited",
-    },
-  };
+    canonical: `/career/${id}`,
+  });
 }
 
 export const revalidate = 3600; // Revalidate every hour

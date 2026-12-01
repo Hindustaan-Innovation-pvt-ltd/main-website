@@ -28,6 +28,21 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/work",
+        destination: "/case-studies",
+        permanent: true,
+      },
+      {
+        source: "/solutions",
+        destination: "/products",
+        permanent: true,
+      },
+      {
+        source: "/solutions/:id",
+        destination: "/products/:id",
+        permanent: true,
+      },
+      {
         source: "/career/ai-engineer",
         destination: "/career",
         permanent: true,

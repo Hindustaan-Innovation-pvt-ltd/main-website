@@ -4,15 +4,14 @@ import Footer2 from "@/components/landing/footer2";
 import { ServicesHero2 } from "@/components/services2/ServicesHero2";
 import { ServicesCategoryGrid2 } from "@/components/services2/ServicesCategoryGrid2";
 import { ServicesCtaBanner2 } from "@/components/services2/ServicesCtaBanner2";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Services",
   description:
     "Explore our full range of services from Hindustaan Innovations Private Limited — Web Development, AI, Cloud Computing, UI/UX Design, Digital Marketing and more.",
-  alternates: {
-    canonical: "/services",
-  },
-};
+  canonical: "/services",
+});
 
 export default function ServicesPage() {
   return (

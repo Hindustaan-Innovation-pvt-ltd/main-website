@@ -5,6 +5,7 @@ import { motion, type Variants } from "motion/react";
 import { BookOpen } from "lucide-react";
 import { BackgroundEffects } from "@/components/landing/BackgroundEffects";
 import { Navbar2 } from "@/components/landing/navbar2";
+import blogsData from "@/blog.json";
 
 interface HeroData {
   pill: string;
@@ -24,8 +25,8 @@ const itemVariants: Variants = {
 };
 
 export function BlogHero() {
-  const [hero, setHero] = useState<HeroData | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [hero, setHero] = useState<HeroData>(blogsData.hero);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     const fetchHero = async () => {

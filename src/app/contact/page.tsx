@@ -1,17 +1,29 @@
 import type { Metadata } from "next";
 import Footer2 from "@/components/landing/footer2";
 import { ContactSection } from "@/components/contact/ContactSection";
-import FaqSection from "@/components/landing/FaqSection";
 import ContactFaqSection from "@/components/contact/ContactFAQ";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Contact Us",
-  description:
-    "Get in touch with Hindustaan Innovations Private Limited to discuss your AI automation, software engineering, and technology needs.",
-  alternates: {
+interface ContactPageProps {
+  searchParams: Promise<Record<string, string | string[] | undefined>>;
+}
+
+export async function generateMetadata({
+  searchParams,
+}: ContactPageProps): Promise<Metadata> {
+  const params = await searchParams;
+  const hasQueryParams = Object.keys(params).length > 0;
+
+  return buildPageMetadata({
+    title: "Contact Us",
+    description:
+      "Get in touch with Hindustaan Innovations Private Limited to discuss your AI automation, software engineering, and technology needs.",
     canonical: "/contact",
-  },
-};
+    robots: hasQueryParams
+      ? { index: false, follow: true }
+      : { index: true, follow: true },
+  });
+}
 
 export default function ContactPage() {
   return (

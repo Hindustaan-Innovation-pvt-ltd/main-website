@@ -4,12 +4,14 @@ import { CtaFooter } from "@/components/landing/CtaFooter";
 import { BookOpen, ChevronRight, Search, Zap, Globe, Bot, Cloud, Code2, Smartphone, ShoppingCart, Megaphone } from "lucide-react";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Documentation",
   description:
     "Guides, references, and documentation for all Hindustaan Innovations Private Limited services, systems, and platforms.",
-};
+  canonical: "/docs",
+});
 
 const DOC_SECTIONS = [
   {

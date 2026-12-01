@@ -2,15 +2,14 @@ import type { Metadata } from "next";
 import { BlogHero } from "@/components/blog/BlogHero";
 import { BlogGrid } from "@/components/blog/BlogGrid";
 import Footer2 from "@/components/landing/footer2";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Blog",
   description:
     "Insights and ideas on AI automation, web development, cloud computing, and digital business strategy from the Hindustaan Innovations Private Limited team.",
-  alternates: {
-    canonical: "/blog",
-  },
-};
+  canonical: "/blog",
+});
 
 export default function BlogPage() {
   return (

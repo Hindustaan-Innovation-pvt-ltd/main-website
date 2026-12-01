@@ -4,6 +4,7 @@ import { Briefcase, ArrowUpRight } from "lucide-react";
 import { motion, type Variants } from "motion/react";
 import { BackgroundEffects } from "@/components/landing/BackgroundEffects";
 import { Navbar2 } from "@/components/landing/navbar2";
+import careersData from "@/careers.json";
 
 interface HeroData {
   pill: string;
@@ -15,8 +16,8 @@ interface HeroData {
 }
 
 export function CareerHero() {
-  const [hero, setHero] = useState<HeroData | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [hero, setHero] = useState<HeroData>(careersData.hero);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     const fetchHero = async () => {

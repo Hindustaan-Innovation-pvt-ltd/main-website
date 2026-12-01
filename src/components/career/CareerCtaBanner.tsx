@@ -4,6 +4,7 @@ import { motion, type Variants } from "motion/react";
 import { ArrowUpRight, Send } from "lucide-react";
 import { HoverBorderGradient } from "../ui/hover-border-gradient";
 import Link from "next/link";
+import careersData from "@/careers.json";
 
 interface CTABannerData {
   pill: string;
@@ -15,8 +16,8 @@ interface CTABannerData {
 }
 
 export function CareerCtaBanner() {
-  const [ctaBanner, setCtaBanner] = useState<CTABannerData | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [ctaBanner, setCtaBanner] = useState<CTABannerData>(careersData.ctaBanner);
+  const [loading, setLoading] = useState(false);
 
   useEffect(() => {
     const fetchBanner = async () => {

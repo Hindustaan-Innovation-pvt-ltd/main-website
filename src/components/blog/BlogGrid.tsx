@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence, type Variants } from "motion/react";
 import { Clock, ArrowUpRight, Bot, Globe, Cloud, Zap, TrendingUp, Brain, Loader2 } from "lucide-react";
 import Link from "next/link";
+import blogsData from "@/blog.json";
 
 /* ── Icon map ── */
 const IconMap: Record<string, React.FC<{ className?: string }>> = {
@@ -131,11 +132,24 @@ function BlogCard({ post }: { post: Post }) {
   );
 }
 
+const initialCategories: Category[] = blogsData.categories.map((category) => ({
+  id: category.id,
+  label: category.label,
+  count:
+    category.id === "all"
+      ? blogsData.posts.length
+      : blogsData.posts.filter((post) => post.category === category.id).length,
+}));
+
+const initialPosts: Post[] = [...blogsData.posts].sort(
+  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
+) as Post[];
+
 export function BlogGrid() {
   const [activeCategory, setActiveCategory] = useState("all");
-  const [categories, setCategories] = useState<Category[]>([]);
-  const [posts, setPosts] = useState<Post[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [categories, setCategories] = useState<Category[]>(initialCategories);
+  const [posts, setPosts] = useState<Post[]>(initialPosts);
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   // Fetch categories on mount
@@ -144,14 +158,11 @@ export function BlogGrid() {
       try {
         const response = await fetch("/api/blogs/categories");
         const data = await response.json();
-        if (data.success) {
-          setCategories(data.categories || []);
-        } else {
-          setError(data.error || "Failed to fetch categories");
+        if (data.success && data.categories) {
+          setCategories(data.categories);
         }
       } catch (err) {
         console.error("Error fetching categories:", err);
-        setError("Failed to load categories");
       }
     };
 
@@ -161,7 +172,9 @@ export function BlogGrid() {
   // Fetch posts when category changes
   useEffect(() => {
     const fetchPosts = async () => {
-      setLoading(true);
+      if (activeCategory !== "all") {
+        setLoading(true);
+      }
       setError(null);
       try {
         const params = new URLSearchParams();

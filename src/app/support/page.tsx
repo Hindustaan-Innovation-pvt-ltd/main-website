@@ -5,12 +5,14 @@ import { HeadphonesIcon, Mail, MessageCircle, Clock, Zap, BookOpen, BarChart2, A
 import Link from "next/link";
 
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Support",
   description:
     "Get dedicated technical help from the Hindustaan Innovations Private Limited support team. Available 24/7 for all our clients.",
-};
+  canonical: "/support",
+});
 
 const CHANNELS = [
   {

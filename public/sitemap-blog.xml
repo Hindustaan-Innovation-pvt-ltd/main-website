@@ -7,21 +7,47 @@
   <!-- Blog Listing Page -->
   <url>
     <loc>https://hindustaan.in/blog</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
 
-  <!--
-    Add individual blog post URLs below as you publish them.
-    Follow this format for each post:
-
+  <!-- Blog Posts -->
   <url>
-    <loc>https://hindustaan.in/blog/your-post-slug</loc>
-    <lastmod>YYYY-MM-DDTHH:MM:SS+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.70</priority>
+    <loc>https://hindustaan.in/blog/future-of-ai-automation</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
   </url>
-  -->
+  <url>
+    <loc>https://hindustaan.in/blog/build-scalable-nextjs-apps</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/blog/cloud-cost-optimisation</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/blog/n8n-workflow-automation-guide</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/blog/business-digital-strategy-2026</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/blog/large-language-models-explained</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
 
 </urlset>

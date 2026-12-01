@@ -175,6 +175,7 @@ export function ServiceDetailView({ serviceId }: Props) {
           <motion.div variants={itemVariants}>
             <Link
               href={`/contact?subject=${encodeURIComponent(card.title)}`}
+              rel="nofollow"
               className="inline-flex items-center gap-2 bg-white text-zinc-900 hover:bg-zinc-100 px-7 py-3 rounded-xl text-sm font-semibold transition-all duration-200 shadow-lg hover:scale-105"
             >
               Get Started <ArrowUpRight className="w-4 h-4" />

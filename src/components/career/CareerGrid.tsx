@@ -318,28 +318,23 @@ function DepartmentSection({ dept }: { dept: Department }) {
 }
 
 export function CareerGrid() {
-  const [departments, setDepartments] = useState<Department[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [departments, setDepartments] = useState<Department[]>(
+    careersData.departments as Department[]
+  );
+  const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     const fetchDepartments = async () => {
-      setLoading(true);
-      setError(null);
       try {
         const response = await fetch("/api/careers");
         const data = await response.json();
 
-        if (data.success) {
-          setDepartments(data.data || []);
-        } else {
-          setError(data.error || "Failed to fetch careers");
+        if (data.success && data.data) {
+          setDepartments(data.data);
         }
       } catch (err) {
         console.error("Error fetching careers:", err);
-        setError("Failed to load career positions");
-      } finally {
-        setLoading(false);
       }
     };
 

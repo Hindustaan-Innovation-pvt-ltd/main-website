@@ -7,7 +7,7 @@
   <!-- Homepage -->
   <url>
     <loc>https://hindustaan.in/</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -15,39 +15,169 @@
   <!-- Primary Navigation Pages -->
   <url>
     <loc>https://hindustaan.in/about</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
+    <loc>https://hindustaan.in/products</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://hindustaan.in/career</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://hindustaan.in/contact</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
   <url>
     <loc>https://hindustaan.in/case-studies</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.75</priority>
+  </url>
+
+  <!-- Products & Solutions -->
+  <url>
+    <loc>https://hindustaan.in/products/karmanisht</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/bhukkadh</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/ghumakkadh</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/truckbharat</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/onstay</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/hindustaan-mart</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/miracal</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/miracal-business</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/vidyum-school-erp</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/aakar-handloom</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/ptc-furnitures</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/products/ludofirst</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- Career Listings -->
+  <url>
+    <loc>https://hindustaan.in/career/full-stack-dev</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/backend-engineer</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/devops-engineer</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/ui-ux-designer</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/motion-designer</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/product-manager</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/ux-researcher</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://hindustaan.in/career/marketing-sales-head</loc>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.70</priority>
   </url>
 
   <!-- Support & Docs -->
   <url>
     <loc>https://hindustaan.in/docs</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.70</priority>
   </url>
   <url>
     <loc>https://hindustaan.in/support</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
   </url>
@@ -55,13 +185,13 @@
   <!-- Legal Pages -->
   <url>
     <loc>https://hindustaan.in/privacy-policy</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.50</priority>
   </url>
   <url>
     <loc>https://hindustaan.in/terms</loc>
-    <lastmod>2026-05-03T10:30:50+00:00</lastmod>
+    <lastmod>2026-12-01T12:35:00+00:00</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.50</priority>
   </url>

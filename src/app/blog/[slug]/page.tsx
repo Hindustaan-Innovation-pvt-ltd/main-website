@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogDetailView } from "@/components/blog/BlogDetailView";
 import blogsData from "@/blog.json";
+import { buildPageMetadata } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ slug: string }>;
@@ -18,13 +19,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   if (!post) return {};
 
-  return {
+  const parsedDate = Date.parse(post.date);
+
+  return buildPageMetadata({
     title: post.title,
     description: post.excerpt,
-    alternates: {
-      canonical: `/blog/${slug}`,
-    },
-  };
+    canonical: `/blog/${slug}`,
+    type: "article",
+    publishedTime: Number.isNaN(parsedDate)
+      ? undefined
+      : new Date(parsedDate).toISOString(),
+  });
 }
 
 export default async function BlogPostPage({ params }: Props) {

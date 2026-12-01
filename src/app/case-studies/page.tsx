@@ -4,15 +4,14 @@ import { CtaFooter } from "@/components/landing/CtaFooter";
 import { ArrowUpRight, BarChart2, TrendingUp, Zap, Users, Clock, Star } from "lucide-react";
 import Link from "next/link";
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Case Studies",
   description:
     "Explore real-world results from Hindustaan Innovations Private Limited — measurable AI automation, software engineering, and digital solutions for modern businesses.",
-  alternates: {
-    canonical: "/case-studies",
-  },
-};
+  canonical: "/case-studies",
+});
 
 const CASES = [
   {

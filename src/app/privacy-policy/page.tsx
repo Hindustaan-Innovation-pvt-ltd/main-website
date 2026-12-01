@@ -3,12 +3,14 @@ import Footer2 from "@/components/landing/footer2";
 import { Shield } from "lucide-react";
 
 import type { Metadata } from "next";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Privacy Policy",
   description:
     "How Hindustaan Innovations Private Limited collects, uses, and protects your personal information.",
-};
+  canonical: "/privacy-policy",
+});
 
 const SECTIONS = [
   {

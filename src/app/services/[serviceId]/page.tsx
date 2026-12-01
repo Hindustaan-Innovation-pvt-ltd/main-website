@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import servicesData from "@/services.json";
 import { ServiceDetailView } from "@/components/services/ServiceDetailView";
+import { buildPageMetadata } from "@/lib/seo";
 
 interface Props {
   params: Promise<{ serviceId: string }>;
@@ -21,13 +22,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     if (found) { card = found; break; }
   }
   if (!card) return {};
-  return {
+  return buildPageMetadata({
     title: card.title,
     description: card.description,
-    alternates: {
-      canonical: `/services/${serviceId}`,
-    },
-  };
+    canonical: `/services/${serviceId}`,
+  });
 }
 
 export default async function ServiceDetailPage({ params }: Props) {

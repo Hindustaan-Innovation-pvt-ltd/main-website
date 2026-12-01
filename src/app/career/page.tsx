@@ -4,15 +4,14 @@ import Footer2 from "@/components/landing/footer2";
 import { CareerHero } from "@/components/career/CareerHero";
 import { CareerGrid } from "@/components/career/CareerGrid";
 import { CareerCtaBanner } from "@/components/career/CareerCtaBanner";
+import { buildPageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Careers",
   description:
     "Join the team at Hindustaan Innovations Private Limited to build the next generation of AI and web automation tools.",
-  alternates: {
-    canonical: "/career",
-  },
-};
+  canonical: "/career",
+});
 
 export default function CareersPage() {
   return (

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { BackgroundEffects } from "@/components/landing/BackgroundEffects";
 import Popups from "@/components/popup/popup";
 import { HeroSection2 } from "@/components/landing/HeroSection2";
@@ -20,6 +21,16 @@ import { ProcessSection2 } from "@/components/landing/ProcessSection2";
 import { WhyUsSection } from "@/components/landing/Whyus";
 import Footer2 from "@/components/landing/footer2";
 import { MobileHoverObserver } from "@/components/landing/MobileHoverObserver";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+};
 
 export default function Home() {
   return (
