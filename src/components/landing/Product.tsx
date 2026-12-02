@@ -157,7 +157,7 @@ const productsData: ProductItemData[] = [
     webImageWidth: 1505,
     webImageHeight: 1045,
     webImageAspectRatio: "1505 / 1045",
-    webUrl: "https://bhukkadh.hindustaan.in/",
+    webUrl: "https://bhukkadh.com/",
     mobileTitle: "Bhukkadh App",
     mobileSubtitle: "Food Delivery App",
     mobileUrl: "https://play.google.com/store/apps/details?id=com.bhukkhad",
@@ -199,7 +199,7 @@ const productsData: ProductItemData[] = [
     description: (
       <span className="text-sm sm:text-[15px] lg:text-[16px] font-bold font-sans leading-relaxed text-left lg:text-justify [text-align-last:left]">
         <a
-          href="https://ghumakkadh.hindustaan.in/"
+          href="https://ghumakkadh.com/"
           target="_blank"
           rel="noopener noreferrer"
           className="text-blue-600 dark:text-blue-400 font-bold hover:underline inline-flex items-center gap-0.5"
@@ -225,7 +225,7 @@ const productsData: ProductItemData[] = [
     mobileMaxHeightClass: "max-h-[160px] sm:max-h-[200px] md:max-h-[230px] lg:max-h-[265px] xl:max-h-[305px] 2xl:max-h-[345px]",
     mobileWidthClass: "w-[82px] min-[380px]:w-[88px] sm:w-[115px] md:w-[132px] lg:w-[150px] xl:w-[172px] 2xl:w-[195px]",
     webImageClass: "object-contain",
-    webUrl: "https://ghumakkadh.hindustaan.in/",
+    webUrl: "https://ghumakkadh.com/",
     mobileTitle: "Ghumakkadh App",
     mobileSubtitle: "Passenger & Parcel Booking",
     mobileImage: "/ghumakkadh_user_uniform.png",
