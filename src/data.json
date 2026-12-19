@@ -684,6 +684,7 @@
         "projectUrl": "https://onstayroom.com/",
         "playStoreUrl": "https://play.google.com/store/apps/details?id=com.onstay",
         "partnerPlayStoreUrl": "https://play.google.com/store/apps/details?id=com.onstay",
+        "appStoreUrl": "https://apps.apple.com/in/app/onstay-rooms/id6826516527",
         "faq": {
           "pill": "FAQ",
           "heading": "Common",
@@ -787,7 +788,7 @@
         "logo": "/Red Abstract Connected Emblem.png",
         "projectUrl": "https://miracal.hindustaan.tech",
         "playStoreUrl": "https://play.google.com/store/apps/details?id=com.miracal",
-        "appStoreUrl": "#",
+        "appStoreUrl": "https://apps.apple.com/in/app/miracal/id6815958877",
         "faq": {
           "pill": "FAQ",
           "heading": "Common",
@@ -856,6 +857,7 @@
         "logo": "/Red Abstract Connected Emblem.png",
         "projectUrl": "https://miracalbussiness.hindustaan.tech",
         "playStoreUrl": "https://play.google.com/store/apps/details?id=com.miracal.business",
+        "appStoreUrl": "https://apps.apple.com/in/app/miracal-business/id6816093693",
         "faq": {
           "pill": "FAQ",
           "heading": "Common",
