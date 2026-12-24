@@ -520,6 +520,7 @@
         "logo": "/bhukkadh_new.png",
         "projectUrl": "https://bhukkadh.com/",
         "playStoreUrl": "https://play.google.com/store/apps/details?id=com.bhukkhad",
+        "appStoreUrl": "https://apps.apple.com/us/app/bhukkadh/id6803089673",
         "partnerPlayStoreUrl": "https://play.google.com/store/apps/details?id=com.bhukkadh.restaurant",
         "partnerAppStoreUrl": "https://apps.apple.com/us/app/bhukkadh-partner/id6802583437",
         "masterPlayStoreUrl": "https://play.google.com/store/apps/details?id=com.bhukkadh.rider",
@@ -684,6 +685,7 @@
         "projectUrl": "https://onstayroom.com/",
         "playStoreUrl": "https://play.google.com/store/apps/details?id=com.onstay",
         "partnerPlayStoreUrl": "https://play.google.com/store/apps/details?id=com.onstay",
+        "partnerAppStoreUrl": "https://apps.apple.com/in/app/onstay-partner/id6826543203",
         "appStoreUrl": "https://apps.apple.com/in/app/onstay-rooms/id6826516527",
         "faq": {
           "pill": "FAQ",

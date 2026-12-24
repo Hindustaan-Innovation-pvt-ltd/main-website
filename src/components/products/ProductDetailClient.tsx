@@ -100,6 +100,32 @@ export function ProductDetailClient({ id }: { id: string }) {
     notFound();
   }
 
+  const sol = solution as any;
+  const hasCompanionApps = Boolean(
+    sol.partnerPlayStoreUrl ||
+      sol.partnerAppStoreUrl ||
+      sol.masterPlayStoreUrl ||
+      sol.masterAppStoreUrl ||
+      sol.riderPlayStoreUrl ||
+      sol.riderAppStoreUrl
+  );
+  const secondaryRoleLabel =
+    sol.masterPlayStoreUrl || sol.masterAppStoreUrl ? "Master" : "Rider";
+  const secondaryPlayStoreUrl = sol.masterPlayStoreUrl || sol.riderPlayStoreUrl;
+  const secondaryAppStoreUrl = sol.masterAppStoreUrl || sol.riderAppStoreUrl;
+
+  const playStoreIcon = (
+    <svg className="w-4 h-4" viewBox="0 0 512 512" fill="currentColor">
+      <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
+    </svg>
+  );
+
+  const appStoreIcon = (
+    <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.37c.62-.75 1.04-1.8 0.92-2.85-.9.04-1.99.6-2.63 1.35-.57.65-1.07 1.72-.94 2.74 1.01.08 2.03-.49 2.65-1.24z" />
+    </svg>
+  );
+
   return (
     <div className="relative min-h-screen flex flex-col bg-[#f5f5f5] dark:bg-[#09090b] text-zinc-900 dark:text-zinc-100 overflow-hidden transition-colors duration-200">
       <Navbar2 />
@@ -148,62 +174,80 @@ export function ProductDetailClient({ id }: { id: string }) {
                 </Link>
               )}
 
-              {(solution as any).playStoreUrl && (
+              {sol.playStoreUrl && (
                 <Link
-                  href={(solution as any).playStoreUrl}
+                  href={sol.playStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-black dark:bg-zinc-800 text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-zinc-800 dark:hover:bg-zinc-700 border border-transparent dark:border-white/10 transition-colors group shadow-md"
                 >
-                  <svg className="w-4 h-4" viewBox="0 0 512 512" fill="currentColor">
-                    <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-                  </svg>
-                  <span>Google Play</span>
+                  {playStoreIcon}
+                  <span>{hasCompanionApps ? solution.title : "Google Play"}</span>
                   <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
               )}
 
-              {(solution as any).appStoreUrl && (
+              {sol.appStoreUrl && (
                 <Link
-                  href={(solution as any).appStoreUrl}
+                  href={sol.appStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-black dark:bg-zinc-800 text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-zinc-800 dark:hover:bg-zinc-700 border border-transparent dark:border-white/10 transition-colors group shadow-md"
                 >
-                  <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM15.4674 15.5C15.4674 15.5 14.1953 17 12 17C9.8047 17 8.5326 15.5 8.5326 15.5M15.4674 15.5C15.4674 15.5 16.5 13.3047 16.5 11.1094C16.5 8.91406 14.4844 7.10938 12 7.10938C9.51562 7.10938 7.5 8.91406 7.5 11.1094C7.5 13.3047 8.5326 15.5 8.5326 15.5M15.4674 15.5L8.5326 15.5" />
-                  </svg>
-                  <span>App Store</span>
+                  {appStoreIcon}
+                  <span>{hasCompanionApps ? solution.title : "App Store"}</span>
                   <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
               )}
 
-              {(solution as any).partnerPlayStoreUrl && (
+              {sol.partnerPlayStoreUrl && (
                 <Link
-                  href={(solution as any).partnerPlayStoreUrl}
+                  href={sol.partnerPlayStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-black dark:bg-zinc-800 text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-zinc-800 dark:hover:bg-zinc-700 border border-transparent dark:border-white/10 transition-colors group shadow-md"
                 >
-                  <svg className="w-4 h-4" viewBox="0 0 512 512" fill="currentColor">
-                    <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-                  </svg>
+                  {playStoreIcon}
                   <span>{solution.title} Partner</span>
                   <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
               )}
 
-              {((solution as any).masterPlayStoreUrl || (solution as any).riderPlayStoreUrl) && (
+              {sol.partnerAppStoreUrl && (
                 <Link
-                  href={(solution as any).masterPlayStoreUrl || (solution as any).riderPlayStoreUrl}
+                  href={sol.partnerAppStoreUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-black dark:bg-zinc-800 text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-zinc-800 dark:hover:bg-zinc-700 border border-transparent dark:border-white/10 transition-colors group shadow-md"
                 >
-                  <svg className="w-4 h-4" viewBox="0 0 512 512" fill="currentColor">
-                    <path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z" />
-                  </svg>
-                  <span>{solution.title} {(solution as any).masterPlayStoreUrl ? "Master" : "Rider"}</span>
+                  {appStoreIcon}
+                  <span>{solution.title} Partner</span>
+                  <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                </Link>
+              )}
+
+              {secondaryPlayStoreUrl && (
+                <Link
+                  href={secondaryPlayStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-black dark:bg-zinc-800 text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-zinc-800 dark:hover:bg-zinc-700 border border-transparent dark:border-white/10 transition-colors group shadow-md"
+                >
+                  {playStoreIcon}
+                  <span>{solution.title} {secondaryRoleLabel}</span>
+                  <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                </Link>
+              )}
+
+              {secondaryAppStoreUrl && (
+                <Link
+                  href={secondaryAppStoreUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-black dark:bg-zinc-800 text-white px-4 py-2 rounded-full font-medium text-sm hover:bg-zinc-800 dark:hover:bg-zinc-700 border border-transparent dark:border-white/10 transition-colors group shadow-md"
+                >
+                  {appStoreIcon}
+                  <span>{solution.title} {secondaryRoleLabel}</span>
                   <ExternalLink className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </Link>
               )}

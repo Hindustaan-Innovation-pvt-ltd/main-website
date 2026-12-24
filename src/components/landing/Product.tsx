@@ -315,6 +315,7 @@ const productsData: ProductItemData[] = [
     secondaryMobileImage: "/onstay_partner.png",
     secondaryMobileOffsetClass: "translate-y-4 sm:translate-y-6 xl:translate-y-8",
     secondaryMobileUrl: "https://play.google.com/store/apps/details?id=com.onstay",
+    secondaryAppStoreUrl: "https://apps.apple.com/in/app/onstay-partner/id6826543203",
   },
   {
     id: "hindustaan-mart",

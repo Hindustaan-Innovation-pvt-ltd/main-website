@@ -94,6 +94,7 @@ const ourProducts: ProductItem[] = [
     websiteUrl: "https://onstayroom.com/",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.onstay",
     appStoreUrl: "https://apps.apple.com/in/app/onstay-rooms/id6826516527",
+    partnerAppStoreUrl: "https://apps.apple.com/in/app/onstay-partner/id6826543203",
     internalRoute: "/products/onstay",
     isExternalWebsite: true,
   },
