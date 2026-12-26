@@ -190,6 +190,19 @@ const ourProducts: ProductItem[] = [
     internalRoute: "/products/ludofirst",
     isExternalWebsite: true,
   },
+  {
+    id: "chessfirst",
+    name: "ChessFirst",
+    category: "Gaming & Entertainment",
+    shortTagline: "Classic strategy across 64 squares",
+    description: "Play full local chess matches with legal-move validation, study opening and endgame lessons, and customize live board themes and vector piece sets.",
+    logo: "/chess.png",
+    websiteUrl: "https://chess.hindustaan.in/",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.chessfirsts",
+    appStoreUrl: "",
+    internalRoute: "/products/chessfirst",
+    isExternalWebsite: true,
+  },
 ];
 
 function GooglePlayIcon({ className = "w-5 h-5" }: { className?: string }) {
@@ -562,58 +575,76 @@ export function OurProductsSection() {
                 ) : null}
 
                 {/* 3. Official Website */}
-                {selectedProduct.isExternalWebsite ? (
-                  <a
-                    href={selectedProduct.websiteUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex items-center justify-between p-3.5 sm:p-4 rounded-2xl bg-red-50 hover:bg-red-100/80 dark:bg-[#f6191c]/15 dark:hover:bg-[#f6191c]/25 text-zinc-900 dark:text-white border border-red-500/30 dark:border-[#f6191c]/30 transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
-                  >
+                {selectedProduct.websiteUrl ? (
+                  selectedProduct.isExternalWebsite ? (
+                    <a
+                      href={selectedProduct.websiteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="group flex items-center justify-between p-3.5 sm:p-4 rounded-2xl bg-red-50 hover:bg-red-100/80 dark:bg-[#f6191c]/15 dark:hover:bg-[#f6191c]/25 text-zinc-900 dark:text-white border border-red-500/30 dark:border-[#f6191c]/30 transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
+                    >
+                      <div className="flex items-center gap-3.5">
+                        <div className="w-10 h-10 rounded-xl bg-red-500/20 text-[#f6191c] dark:text-red-400 flex items-center justify-center shrink-0">
+                          <Globe className="w-5 h-5" />
+                        </div>
+                        <div>
+                          <div className="text-[10px] sm:text-[11px] text-red-700 dark:text-red-400 font-semibold uppercase tracking-wider">
+                            Web Platform
+                          </div>
+                          <div className="text-sm sm:text-base font-bold leading-tight">
+                            Visit Official Website
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-1.5 text-xs font-semibold text-[#f6191c] dark:text-red-400 group-hover:translate-x-0.5 transition-transform">
+                        <span>Launch</span>
+                        <ExternalLink className="w-3.5 h-3.5" />
+                      </div>
+                    </a>
+                  ) : (
+                    <Link
+                      href={selectedProduct.websiteUrl}
+                      onClick={() => setSelectedProduct(null)}
+                      className="group flex items-center justify-between p-3.5 sm:p-4 rounded-2xl bg-red-50 hover:bg-red-100/80 dark:bg-[#f6191c]/15 dark:hover:bg-[#f6191c]/25 text-zinc-900 dark:text-white border border-red-500/30 dark:border-[#f6191c]/30 transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
+                    >
+                      <div className="flex items-center gap-3.5">
+                        <div className="w-10 h-10 rounded-xl bg-red-500/20 text-[#f6191c] dark:text-red-400 flex items-center justify-center shrink-0">
+                          <Globe className="w-5 h-5" />
+                        </div>
+                        <div>
+                          <div className="text-[10px] sm:text-[11px] text-red-700 dark:text-red-400 font-semibold uppercase tracking-wider">
+                            Web Platform
+                          </div>
+                          <div className="text-sm sm:text-base font-bold leading-tight">
+                            Explore Enterprise Suite
+                          </div>
+                        </div>
+                      </div>
+
+                      <div className="flex items-center gap-1.5 text-xs font-semibold text-[#f6191c] dark:text-red-400 group-hover:translate-x-0.5 transition-transform">
+                        <span>Explore</span>
+                        <ArrowRight className="w-3.5 h-3.5" />
+                      </div>
+                    </Link>
+                  )
+                ) : !selectedProduct.playStoreUrl && !selectedProduct.appStoreUrl ? (
+                  <div className="flex items-center justify-between p-3.5 sm:p-4 rounded-2xl bg-zinc-100 dark:bg-zinc-900 text-zinc-600 dark:text-zinc-400 border border-zinc-200 dark:border-white/10">
                     <div className="flex items-center gap-3.5">
-                      <div className="w-10 h-10 rounded-xl bg-red-500/20 text-[#f6191c] dark:text-red-400 flex items-center justify-center shrink-0">
-                        <Globe className="w-5 h-5" />
+                      <div className="w-10 h-10 rounded-xl bg-zinc-200/70 dark:bg-zinc-800 flex items-center justify-center shrink-0">
+                        <Sparkles className="w-5 h-5 text-zinc-500 dark:text-zinc-400" />
                       </div>
                       <div>
-                        <div className="text-[10px] sm:text-[11px] text-red-700 dark:text-red-400 font-semibold uppercase tracking-wider">
-                          Web Platform
+                        <div className="text-[10px] sm:text-[11px] uppercase tracking-wider font-semibold text-zinc-500 dark:text-zinc-400">
+                          Platform Status
                         </div>
-                        <div className="text-sm sm:text-base font-bold leading-tight">
-                          Visit Official Website
-                        </div>
-                      </div>
-                    </div>
-
-                    <div className="flex items-center gap-1.5 text-xs font-semibold text-[#f6191c] dark:text-red-400 group-hover:translate-x-0.5 transition-transform">
-                      <span>Launch</span>
-                      <ExternalLink className="w-3.5 h-3.5" />
-                    </div>
-                  </a>
-                ) : (
-                  <Link
-                    href={selectedProduct.websiteUrl}
-                    onClick={() => setSelectedProduct(null)}
-                    className="group flex items-center justify-between p-3.5 sm:p-4 rounded-2xl bg-red-50 hover:bg-red-100/80 dark:bg-[#f6191c]/15 dark:hover:bg-[#f6191c]/25 text-zinc-900 dark:text-white border border-red-500/30 dark:border-[#f6191c]/30 transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 cursor-pointer"
-                  >
-                    <div className="flex items-center gap-3.5">
-                      <div className="w-10 h-10 rounded-xl bg-red-500/20 text-[#f6191c] dark:text-red-400 flex items-center justify-center shrink-0">
-                        <Globe className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <div className="text-[10px] sm:text-[11px] text-red-700 dark:text-red-400 font-semibold uppercase tracking-wider">
-                          Web Platform
-                        </div>
-                        <div className="text-sm sm:text-base font-bold leading-tight">
-                          Explore Enterprise Suite
+                        <div className="text-sm sm:text-base font-bold text-zinc-800 dark:text-zinc-200 leading-tight">
+                          Coming Soon
                         </div>
                       </div>
                     </div>
-
-                    <div className="flex items-center gap-1.5 text-xs font-semibold text-[#f6191c] dark:text-red-400 group-hover:translate-x-0.5 transition-transform">
-                      <span>Explore</span>
-                      <ArrowRight className="w-3.5 h-3.5" />
-                    </div>
-                  </Link>
-                )}
+                  </div>
+                ) : null}
               </div>
 
               {/* Modal Footer */}

@@ -1128,6 +1128,65 @@
             }
           ]
         }
+      },
+      {
+        "id": "chessfirst",
+        "type": "games",
+        "title": "ChessFirst",
+        "shortDescription": "Every move tells a story across 64 squares — classic strategy chess with legal-move validation, lessons, and custom boards.",
+        "description": "Play full local chess matches with legal-move validation, study opening and endgame lessons, switch between 5 clock presets, and customize your off-white & charcoal board.",
+        "fullDescription": "ChessFirst, developed by Hindustaan Innovations Private Limited, is a flagship strategy chess platform built around clean craft and responsive gameplay across 64 squares. Whether you are learning fundamentals or playing rapid matches, ChessFirst delivers click-to-move and pointer drag-and-drop controls, pawn promotion pickers, right-click arrows, and full legal-move validation.\n\nExplore structured opening and endgame lessons, choose from five clock presets ranging from Bullet to Classic, switch seamlessly between Dark and Light UI modes, and customize four board palettes alongside two custom vector SVG piece sets.",
+        "image": "/chess_site.png",
+        "mobileImage": "/ChessFirst iPhone Game Mockup.png",
+        "logo": "/chess.png",
+        "projectUrl": "https://chess.hindustaan.in/",
+        "playStoreUrl": "https://play.google.com/store/apps/details?id=com.chessfirsts",
+        "modules": [
+          {
+            "title": "Playable Local Board",
+            "description": "Click-to-move, pointer drag-and-drop, pawn promotion picker, right-click arrows, and full legal-move validation.",
+            "icon": "Layers"
+          },
+          {
+            "title": "5 Clock Presets",
+            "description": "Choose from five competitive time controls ranging from fast Bullet rounds to Classic matches.",
+            "icon": "Zap"
+          },
+          {
+            "title": "Live Themes & Piece Sets",
+            "description": "Switch between Dark/Light UI, four board palettes including High Contrast, and two custom SVG piece sets.",
+            "icon": "Sparkles"
+          },
+          {
+            "title": "Opening & Endgame Lessons",
+            "description": "Study interactive opening previews and endgame strategies directly inside the app.",
+            "icon": "BookOpen"
+          }
+        ],
+        "faq": {
+          "pill": "FAQ",
+          "heading": "Common",
+          "headingItalic": "Questions",
+          "subheading": "Everything you need to know about ChessFirst.",
+          "questions": [
+            {
+              "question": "What is ChessFirst?",
+              "answer": "ChessFirst is a classic strategy chess platform developed by Hindustaan Innovations Private Limited featuring full legal-move validation, opening and endgame lessons, clock presets, and customizable board themes."
+            },
+            {
+              "question": "What controls and board features are supported?",
+              "answer": "ChessFirst supports both click-to-move and pointer drag-and-drop, pawn promotion selection, right-click tactical arrows, Dark/Light UI modes, four board palettes, and two custom vector piece sets."
+            },
+            {
+              "question": "What time controls are available?",
+              "answer": "You can choose from five clock presets spanning Bullet through Classic time controls."
+            },
+            {
+              "question": "Where can I play ChessFirst?",
+              "answer": "You can play ChessFirst on the web at https://chess.hindustaan.in/ or download it on Google Play."
+            }
+          ]
+        }
       }
     ]
   }

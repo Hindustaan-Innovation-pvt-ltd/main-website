@@ -481,6 +481,45 @@ const productsData: ProductItemData[] = [
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.ludofirst",
     appStoreUrl: "https://apps.apple.com/in/app/ludo-first/id6830511590",
   },
+  {
+    id: "chessfirst",
+    name: "ChessFirst",
+    tagline: "Classic strategy across 64 squares",
+    taglineClassName: "text-xs sm:text-[13px] lg:text-[16px] font-bold font-sans",
+    category: "Gaming & Entertainment",
+    descriptionClassName: "text-sm sm:text-[15px] lg:text-[16px] font-bold font-sans leading-relaxed text-left lg:text-justify [text-align-last:left]",
+    description: (
+      <span className="text-sm sm:text-[15px] lg:text-[16px] font-bold font-sans leading-relaxed text-left lg:text-justify [text-align-last:left]">
+        <a
+          href="https://chess.hindustaan.in/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#f6191c] dark:text-red-400 font-bold hover:underline"
+        >
+          ChessFirst
+        </a>
+        {", powered by Hindustaan Innovations Private Limited, is a modern chess experience built for classic strategy across 64 squares. Play full local matches with legal-move validation, study opening and endgame lessons, switch between 5 clock presets from Bullet to Classic, and customize live board themes and vector piece sets."}
+      </span>
+    ),
+    highlights: ["Playable Local Board", "5 Clock Presets", "Live Themes & Piece Sets"],
+    logo: "/chess.png",
+    internalRoute: "/products/chessfirst",
+    webTitle: "ChessFirst Web",
+    webSubtitle: "Classic Strategy Chess",
+    webImage: "/chess_site.png",
+    webImageWidth: 1506,
+    webImageHeight: 1045,
+    webImageAspectRatio: "1506 / 1045",
+    webUrl: "https://chess.hindustaan.in/",
+    mobileTitle: "ChessFirst App",
+    mobileSubtitle: "Classic Strategy Chess",
+    mobileImage: "/ChessFirst iPhone Game Mockup.png",
+    mobileWidthClass: "w-[50%] sm:w-[46%] lg:w-[54%] xl:w-[50%] md:w-[44%] max-w-[175px] sm:max-w-[210px] lg:max-w-[255px] xl:max-w-[295px] 2xl:max-w-[340px]",
+    mobileMaxHeightClass: "max-h-[225px] sm:max-h-[275px] lg:max-h-[300px] xl:max-h-[380px] 2xl:max-h-[460px]",
+    mobileOffsetClass: "-translate-y-1 sm:-translate-y-1.5 lg:-translate-y-2 xl:-translate-y-2.5",
+    mobileUrl: "https://play.google.com/store/apps/details?id=com.chessfirsts",
+    playStoreUrl: "https://play.google.com/store/apps/details?id=com.chessfirsts",
+  },
 ];
 
 

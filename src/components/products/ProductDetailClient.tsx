@@ -280,6 +280,7 @@ export function ProductDetailClient({ id }: { id: string }) {
                 src={solution.image}
                 alt={solution.title}
                 fill
+                sizes="(max-width: 1280px) 100vw, 1280px"
                 className="object-contain md:object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-white/10 via-transparent to-transparent z-10 pointer-events-none" />
@@ -334,7 +335,13 @@ export function ProductDetailClient({ id }: { id: string }) {
               <div className="absolute inset-0 flex items-center justify-center p-12">
                 <div className="w-full h-full rounded-3xl bg-white dark:bg-zinc-850 border border-zinc-200 dark:border-white/10 shadow-2xl flex items-center justify-center relative group">
                   <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white/10 via-transparent to-transparent opacity-50" />
-                  <Image src={solution.logo || solution.image} alt={solution.title} fill className="object-contain p-4 rounded-3xl opacity-90 hover:opacity-100 transition-opacity" />
+                  <Image
+                    src={solution.logo || solution.image}
+                    alt={solution.title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 560px"
+                    className="object-contain p-4 rounded-3xl opacity-90 hover:opacity-100 transition-opacity"
+                  />
                 </div>
               </div>
             </motion.div>
